@@ -11,10 +11,10 @@ int main() {
     std::cin >> a >> b;
 
     // 计算a+b的和
-    int sum = a + b;
+    int sum = a + b + 1;
 
     // 输出结果
-    std::cout << a << " + " << b << " = " << sum << std::endl;
+    std::cout << a << " + " << b << " + 1 = " << sum << std::endl;
 
     return 0;
 }
